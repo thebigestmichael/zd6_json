@@ -1,0 +1,8 @@
+{
+  "name": "Михаил",
+  "skills": ["HTML", "CSS", "JavaScript", "SQL"],
+  "projects": [
+    { "title": "Сайт портфолио", "desc": "Личный сайт с проектами" },
+    { "title": "TODO приложение", "desc": "Список задач на JS" }
+  ]
+}
